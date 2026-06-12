@@ -57,6 +57,3 @@ The model has about 8 million trainable parameters.
 
 The model reached a best test accuracy of 94.69% after 200 epochs. Training accuracy and test accuracy are tracked per epoch, and training loss is tracked per batch. See `PROJECT_REPORT.md` for a more detailed discussion of how accuracy progressed over training and what the results suggest about the model.
 
-## License
-
-Add a license file if you want others to be able to reuse this code (for example, the MIT license is a common permissive choice).
