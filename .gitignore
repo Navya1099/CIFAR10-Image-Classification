@@ -1,0 +1,23 @@
+# Data
+data/
+cifar-10-batches-py/
+*.tar.gz
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Generated plots
+training_plots.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+.DS_Store
